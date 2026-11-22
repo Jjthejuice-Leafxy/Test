@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261122-220959-b4tf",
+      "title": "Kryskàa",
+      "commanders": [
+        "Kryskàa"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-11-22T14:09:59.000Z",
+      "dateEnd": "2026-11-22T15:01:55.847Z",
+      "dateLabel": "11/22/2026, 10:09:59 PM - 11/22/2026, 11:01:55 PM",
+      "url": "https://Jjthejuice-Leafxy.github.io/Test/?report=20261122-220959-b4tf",
+      "publishedBy": "Jjthejuice-Leafxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261024-154309-t52t",
       "title": "Incôgnïto, Kryskàa",
       "commanders": [
