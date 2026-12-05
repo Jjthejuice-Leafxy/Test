@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261205-203215-l3pt",
+      "title": "Incôgnïto",
+      "commanders": [
+        "Incôgnïto"
+      ],
+      "guild": {
+        "id": "51E25755-67E3-E311-BB46-80C16E7C6D65",
+        "name": "Juang Number Ten",
+        "tag": "JNT"
+      },
+      "dateStart": "2026-12-05T12:32:15.000Z",
+      "dateEnd": "2026-12-05T13:30:06.283Z",
+      "dateLabel": "12/5/2026, 8:32:15 PM - 12/5/2026, 9:30:06 PM",
+      "url": "https://Jjthejuice-Leafxy.github.io/Test/?report=20261205-203215-l3pt",
+      "publishedBy": "Jjthejuice-Leafxy",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 41,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 39,
+        "avgEnemySize": 57
+      }
+    },
+    {
       "id": "20261128-211440-3ugz",
       "title": "Incôgnïto",
       "commanders": [
